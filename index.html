@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f6">
+  <title>My New Year Wishes for You ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <canvas id="fireworksCanvas"></canvas>
+  <div class="floating-hearts" id="hearts"></div>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <header class="hero">
+
+      <div class="top-label">♡ A SPECIAL NIGHT ♡</div>
+
+      <p class="eyebrow">TO MY FAVORITE PERSON</p>
+
+      <h1>
+        Happy New Year
+        <span>2027 </span>
+      </h1>
+
+      <div class="pink-line"></div>
+
+      <p class="hero-text">
+        A new year, a new chapter, and a thousand
+        beautiful wishes for someone special.
+      </p>
+
+      <p class="countdown-title">COUNTING DOWN TO 2027</p>
+
+      <div class="countdown">
+
+        <div class="time-box">
+          <span id="days">00</span>
+          <small>DAYS</small>
+        </div>
+
+        <div class="time-box">
+          <span id="hours">00</span>
+          <small>HOURS</small>
+        </div>
+
+        <div class="time-box">
+          <span id="minutes">00</span>
+          <small>MINUTES</small>
+        </div>
+
+        <div class="time-box">
+          <span id="seconds">00</span>
+          <small>SECONDS</small>
+        </div>
+
+      </div>
+
+      <p class="hero-date">31 DECEMBER 2026 · 11:59 PM</p>
+
+      <a href="#secret" class="discover-btn">
+        Discover your surprises ♡ ↓
+      </a>
+
+    </header>
+
+
+    <!-- SECRET LETTER -->
+    <section class="section-card" id="secret">
+
+      <p class="section-number">01 — A LITTLE SECRET</p>
+
+      <div class="section-icon">💌</div>
+
+      <h2>A Little Secret</h2>
+
+      <p class="section-description">
+        There's something special I want you to read...
+      </p>
+
+      <button class="pink-button" id="secretBtn">
+        Open your letter 💗
+      </button>
+
+      <div class="secret-message" id="secretMessage">
+
+        <div class="letter-decoration">♡</div>
+
+        <p>
+          Before this year ends, I just want you to know
+          how special you are to me.
+        </p>
+
+        <p>
+          You made ordinary moments feel magical,
+          and I hope this new year brings us even more
+          beautiful memories, laughter and happiness.
+        </p>
+
+        <p>
+          I hope all your dreams come true, that you
+          always have a reason to smile, and that life
+          surprises you with the most beautiful things.
+        </p>
+
+        <p class="letter-ending">
+          You are one of my favorite wishes. ♡
+        </p>
+
+        <div class="signature">With love, Eya 💗</div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WISHES -->
+    <section class="section-card">
+
+      <p class="section-number">02 — SEVEN LITTLE WISHES</p>
+
+      <div class="section-icon"></div>
+
+      <h2>My Wishes for You</h2>
+
+      <p class="section-description">
+        Seven little wishes, all from my heart.
+        Click each one to discover its message.
+      </p>
+
+      <div class="wishes-grid">
+
+        <button class="wish">
+          <span>01 </span>
+          Happiness
+        </button>
+
+        <button class="wish">
+          <span>02 </span>
+          Success
+        </button>
+
+        <button class="wish">
+          <span>03 </span>
+          Peace
+        </button>
+
+        <button class="wish">
+          <span>04 </span>
+          Beautiful dreams
+        </button>
+
+        <button class="wish">
+          <span>05 </span>
+          Endless smiles
+        </button>
+
+        <button class="wish">
+          <span>06 </span>
+          Love
+        </button>
+
+        <button class="wish">
+          <span>07 </span>
+          Memories together
+        </button>
+
+      </div>
+
+      <p class="wish-result" id="wishResult">
+        Pick a wish, sweetheart ♡
+      </p>
+
+    </section>
+
+
+    <!-- SCRATCH TO REVEAL -->
+    <section class="section-card scratch-section">
+
+      <p class="section-number">03 — A SECRET JUST FOR YOU</p>
+
+      <div class="section-icon">🎀</div>
+
+      <h2>Scratch to Reveal</h2>
+
+      <p class="section-description">
+        A tiny surprise is waiting for you...
+        Scratch the card and discover my wishes!
+      </p>
+
+      <div class="scratch-wrapper">
+
+        <div class="scratch-message">
+
+          <span class="scratch-heart">💗</span>
+
+          <h3>My 2027 wishes for you...</h3>
+
+          <p>
+            More smiles, more hugs, more adventures,
+            and endless happy moments together!
+          </p>
+
+          <span class="scratch-signature">
+            You're my favorite wish. ♡
+          </span>
+
+        </div>
+
+        <canvas id="scratchCanvas"></canvas>
+
+      </div>
+
+      <p class="scratch-hint" id="scratchHint">
+         Use your finger or mouse to scratch the card.
+      </p>
+
+    </section>
+
+
+    <!-- QUESTION -->
+    <section class="section-card question-section">
+
+      <p class="section-number">04 — ONE LAST THING</p>
+
+      <h2>One Last Question...</h2>
+
+      <p class="question-text">
+        Will you make more beautiful memories with me in 2027?
+      </p>
+
+      <div class="answer-buttons">
+
+        <button class="pink-button" id="yesBtn">
+          YES, OF COURSE! ❤️
+        </button>
+
+        <button class="no-button" id="noBtn">
+          NO 🙈
+        </button>
+
+      </div>
+
+      <p id="answerMessage" class="answer-message"></p>
+
+      <!-- FINAL SURPRISE -->
+      <div class="final-surprise" id="finalSurprise">
+
+        <div class="final-stars">✧ ♡ ✧</div>
+
+        <p class="final-label">A LITTLE SURPRISE FOR YOU</p>
+
+        <h2>Then here's my wish...</h2>
+
+        <p>
+          May 2027 give us countless reasons to smile,
+          moments worth remembering and memories
+          that we'll talk about for years.
+        </p>
+
+        <p class="final-highlight">
+          If I could choose one person to share
+          a thousand new beginnings with,
+          I'd choose you. ❤️
+        </p>
+
+        <div class="final-signature">
+          Always with love,<br>
+          <span>Eya ♡</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+      <div class="footer-line"></div>
+
+      <p class="footer-main">
+        A little website, a million feelings.
+      </p>
+
+      <p class="footer-signature">
+        Made with love by Eya ♡
+      </p>
+
+      <p class="footer-date">31 · 12 · 2026</p>
+
+      <div class="footer-heart">💗</div>
+
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
